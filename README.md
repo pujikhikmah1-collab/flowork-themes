@@ -17,6 +17,9 @@ salinan desain saat ini agar dapat ditinjau dan diubah terpisah.
 3. Terapkan perubahan ke crate privat, lalu jalankan `cargo test` dan build
    release sebelum dipasang.
 
+Panel atas menampilkan aplikasi yang sedang terbuka. Judul dibatasi maksimal
+10 karakter; klik nama untuk fokus, tombol `×` atau klik tengah untuk menutup.
+
 `theme.slint` menyimpan token warna dan radius bersama. Komponen UI lain masih
 memakai beberapa warna langsung, jadi perubahan desain dapat mencakup file
 Slint terkait, bukan hanya token tersebut.
